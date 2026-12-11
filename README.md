@@ -231,6 +231,7 @@ Daily LeetCode solutions with clean and optimized Java code. Consistently update
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Amit27181/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3794-reverse-string-prefix](https://github.com/Amit27181/LeetCode/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Amit27181/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Amit27181/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Backtracking
 |  |
 | ------- |
@@ -260,6 +261,7 @@ Daily LeetCode solutions with clean and optimized Java code. Consistently update
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Amit27181/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3794-reverse-string-prefix](https://github.com/Amit27181/LeetCode/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Amit27181/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Amit27181/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Enumeration
 |  |
 | ------- |
