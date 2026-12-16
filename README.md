@@ -54,6 +54,7 @@ Daily LeetCode solutions with clean and optimized Java code. Consistently update
 | [3693-climbing-stairs-ii](https://github.com/Amit27181/LeetCode/tree/master/3693-climbing-stairs-ii) |
 | [3731-find-missing-elements](https://github.com/Amit27181/LeetCode/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Amit27181/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Amit27181/LeetCode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Amit27181/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Amit27181/LeetCode/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Amit27181/LeetCode/tree/master/3903-smallest-stable-index-i) |
@@ -202,6 +203,7 @@ Daily LeetCode solutions with clean and optimized Java code. Consistently update
 | [0877-stone-game](https://github.com/Amit27181/LeetCode/tree/master/0877-stone-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Amit27181/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3693-climbing-stairs-ii](https://github.com/Amit27181/LeetCode/tree/master/3693-climbing-stairs-ii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Amit27181/LeetCode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Memoization
 |  |
 | ------- |
