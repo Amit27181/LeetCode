@@ -409,6 +409,7 @@ Daily LeetCode solutions with clean and optimized Java code. Consistently update
 | [0110-balanced-binary-tree](https://github.com/Amit27181/LeetCode/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Amit27181/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Amit27181/LeetCode/tree/master/0112-path-sum) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/Amit27181/LeetCode/tree/master/0129-sum-root-to-leaf-numbers) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -418,6 +419,7 @@ Daily LeetCode solutions with clean and optimized Java code. Consistently update
 | [0110-balanced-binary-tree](https://github.com/Amit27181/LeetCode/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Amit27181/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Amit27181/LeetCode/tree/master/0112-path-sum) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/Amit27181/LeetCode/tree/master/0129-sum-root-to-leaf-numbers) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -436,6 +438,7 @@ Daily LeetCode solutions with clean and optimized Java code. Consistently update
 | [0110-balanced-binary-tree](https://github.com/Amit27181/LeetCode/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Amit27181/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Amit27181/LeetCode/tree/master/0112-path-sum) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/Amit27181/LeetCode/tree/master/0129-sum-root-to-leaf-numbers) |
 ## Binary Search Tree
 |  |
 | ------- |
