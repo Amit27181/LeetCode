@@ -121,6 +121,7 @@ Daily LeetCode solutions with clean and optimized Java code. Consistently update
 | [0258-add-digits](https://github.com/Amit27181/LeetCode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Amit27181/LeetCode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Amit27181/LeetCode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Amit27181/LeetCode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Amit27181/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Amit27181/LeetCode/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Amit27181/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -460,4 +461,8 @@ Daily LeetCode solutions with clean and optimized Java code. Consistently update
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Amit27181/LeetCode/tree/master/0062-unique-paths) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Amit27181/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
