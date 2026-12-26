@@ -129,6 +129,7 @@ Daily LeetCode solutions with clean and optimized Java code. Consistently update
 | [0504-base-7](https://github.com/Amit27181/LeetCode/tree/master/0504-base-7) |
 | [0509-fibonacci-number](https://github.com/Amit27181/LeetCode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Amit27181/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Amit27181/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Amit27181/LeetCode/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Amit27181/LeetCode/tree/master/0877-stone-game) |
 | [1323-maximum-69-number](https://github.com/Amit27181/LeetCode/tree/master/1323-maximum-69-number) |
@@ -168,6 +169,7 @@ Daily LeetCode solutions with clean and optimized Java code. Consistently update
 | [0231-power-of-two](https://github.com/Amit27181/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Amit27181/LeetCode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Amit27181/LeetCode/tree/master/0342-power-of-four) |
+| [0672-bulb-switcher-ii](https://github.com/Amit27181/LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Amit27181/LeetCode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Divide and Conquer
 |  |
@@ -434,6 +436,7 @@ Daily LeetCode solutions with clean and optimized Java code. Consistently update
 | [0111-minimum-depth-of-binary-tree](https://github.com/Amit27181/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Amit27181/LeetCode/tree/master/0112-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Amit27181/LeetCode/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Amit27181/LeetCode/tree/master/0672-bulb-switcher-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -442,6 +445,7 @@ Daily LeetCode solutions with clean and optimized Java code. Consistently update
 | [0104-maximum-depth-of-binary-tree](https://github.com/Amit27181/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Amit27181/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Amit27181/LeetCode/tree/master/0112-path-sum) |
+| [0672-bulb-switcher-ii](https://github.com/Amit27181/LeetCode/tree/master/0672-bulb-switcher-ii) |
 ## Binary Tree
 |  |
 | ------- |
